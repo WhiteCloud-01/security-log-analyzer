@@ -1,0 +1,141 @@
+timestamp,source,event_type,username,source_ip,message,label,scenario
+2026-12-01 02:10:00,auth,login_failed,admin,203.0.113.5,Wrong password,suspicious,S1_R1_bruteforce
+2026-12-01 02:10:10,auth,login_failed,admin,203.0.113.5,Wrong password,suspicious,S1_R1_bruteforce
+2026-12-01 02:10:20,auth,login_failed,admin,203.0.113.5,Wrong password,suspicious,S1_R1_bruteforce
+2026-12-01 02:10:30,auth,login_failed,admin,203.0.113.5,Wrong password,suspicious,S1_R1_bruteforce
+2026-12-01 02:10:40,auth,login_failed,admin,203.0.113.5,Wrong password,suspicious,S1_R1_bruteforce
+2026-12-01 02:10:50,auth,login_failed,admin,203.0.113.5,Wrong password,suspicious,S1_R1_bruteforce
+2026-12-01 03:20:00,auth,login_failed,ahmed,203.0.113.9,Wrong password,suspicious,S2_R1_R2_bruteforce_success
+2026-12-01 03:20:08,auth,login_failed,ahmed,203.0.113.9,Wrong password,suspicious,S2_R1_R2_bruteforce_success
+2026-12-01 03:20:16,auth,login_failed,ahmed,203.0.113.9,Wrong password,suspicious,S2_R1_R2_bruteforce_success
+2026-12-01 03:20:24,auth,login_failed,ahmed,203.0.113.9,Wrong password,suspicious,S2_R1_R2_bruteforce_success
+2026-12-01 03:20:32,auth,login_failed,ahmed,203.0.113.9,Wrong password,suspicious,S2_R1_R2_bruteforce_success
+2026-12-01 03:20:40,auth,login_failed,ahmed,203.0.113.9,Wrong password,suspicious,S2_R1_R2_bruteforce_success
+2026-12-01 03:20:48,auth,login_success,ahmed,203.0.113.9,Login ok,suspicious,S2_R1_R2_bruteforce_success
+2026-12-01 04:30:00,auth,login_failed,fatima,203.0.113.20,Wrong password,suspicious,S3_R2_only
+2026-12-01 04:30:15,auth,login_failed,fatima,203.0.113.20,Wrong password,suspicious,S3_R2_only
+2026-12-01 04:30:30,auth,login_failed,fatima,203.0.113.20,Wrong password,suspicious,S3_R2_only
+2026-12-01 04:30:45,auth,login_success,fatima,203.0.113.20,Login ok,suspicious,S3_R2_only
+2026-12-01 05:15:00,auth,account_created,backdoor01,203.0.113.5,New account created by admin,suspicious,S4_R3_priv_change
+2026-12-01 05:16:00,auth,privilege_change,backdoor01,203.0.113.5,User added to group Administrators,suspicious,S4_R3_priv_change
+2026-12-01 06:00:00,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:02,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:04,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:06,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:08,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:10,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:12,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:14,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:16,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:18,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:20,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:22,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:24,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:26,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:28,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:30,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:32,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:34,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:36,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+,auth,login_failed,ali,192.168.1.10,Missing timestamp,malformed,M1
+2026-12-01 06:00:38,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:40,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:42,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:44,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:46,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 06:00:48,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 07:45:00,app,access_denied,hina,192.168.1.15,Denied: /admin/config,suspicious,S6_R5_access_denied
+2026-12-01 07:45:20,app,access_denied,hina,192.168.1.15,Denied: /admin/config,suspicious,S6_R5_access_denied
+2026-12-01 07:45:40,app,access_denied,hina,192.168.1.15,Denied: /admin/config,suspicious,S6_R5_access_denied
+2026-12-01 07:46:00,app,access_denied,hina,192.168.1.15,Denied: /admin/config,suspicious,S6_R5_access_denied
+2026-12-01 07:46:20,app,access_denied,hina,192.168.1.15,Denied: /admin/config,suspicious,S6_R5_access_denied
+2026-12-01 07:46:40,app,access_denied,hina,192.168.1.15,Denied: /admin/config,suspicious,S6_R5_access_denied
+2026-12-01 08:14:32,auth,login_success,sara,192.168.1.11,Login ok,normal,normal
+2026-12-01 08:38:07,app,file_access,sara,192.168.1.11,Opened shared document,normal,normal
+2026-12-01 08:39:14,auth,login_failed,usman,192.168.1.14,Wrong password,normal,normal_typo
+2026-12-01 08:42:14,auth,login_success,usman,192.168.1.14,Login ok,normal,normal
+2026-12-01 08:44:27,auth,login_success,ahmed,192.168.1.12,Login ok,normal,normal
+2026-12-01 09:10:42,auth,login_failed,hina,192.168.1.15,Wrong password,normal,normal_typo
+2026-12-01 09:13:42,auth,login_success,hina,192.168.1.15,Login ok,normal,normal
+2026-12-01 09:14:59,auth,login_failed,bilal,192.168.1.16,Wrong password,normal,normal_typo
+2026-12-01 09:17:59,auth,login_success,bilal,192.168.1.16,Login ok,normal,normal
+2026-12-01 09:33:08,app,file_access,usman,192.168.1.14,Opened shared document,normal,normal
+2026-12-01 09:41:51,app,file_access,ahmed,192.168.1.12,Opened shared document,normal,normal
+2026-12-01 09:43:38,app,file_access,usman,192.168.1.14,Opened shared document,normal,normal
+2026-12-01 09:43:49,app,file_access,ahmed,192.168.1.12,Opened shared document,normal,normal
+2026-12-01 09:44:50,app,file_access,bilal,192.168.1.16,Opened shared document,normal,normal
+2026-12-01 09:48:02,auth,login_failed,fatima,192.168.1.13,Wrong password,normal,normal_typo
+2026-12-01 09:50:00,auth,login_failed,bilal,192.168.1.16,Wrong password,normal,B1_below_threshold
+2026-12-01 09:50:20,auth,login_failed,bilal,192.168.1.16,Wrong password,normal,B1_below_threshold
+2026-12-01 09:50:40,auth,login_failed,bilal,192.168.1.16,Wrong password,normal,B1_below_threshold
+2026-12-01 09:51:00,auth,login_failed,bilal,192.168.1.16,Wrong password,normal,B1_below_threshold
+2026-12-01 09:51:02,auth,login_success,fatima,192.168.1.13,Login ok,normal,normal
+2026-12-01 09:56:13,app,file_access,bilal,192.168.1.16,Opened shared document,normal,normal
+2026-12-01 10:00:20,app,file_access,hina,192.168.1.15,Opened shared document,normal,normal
+2026-12-01 10:04:01,auth,login_failed,ali,192.168.1.10,Wrong password,normal,normal_typo
+2026-12-01 10:06:17,app,file_access,sara,192.168.1.11,Opened shared document,normal,normal
+2026-12-01 10:07:01,auth,login_success,ali,192.168.1.10,Login ok,normal,normal
+2026-12-01 10:17:00,app,file_access,sara,192.168.1.11,Opened shared document,normal,normal
+2026-12-01 10:45:15,app,file_access,ahmed,192.168.1.12,Opened shared document,normal,normal
+2026-12-01 10:52:09,app,file_access,usman,192.168.1.14,Opened shared document,normal,normal
+2026-12-01 10:00:00,auth,login_failed
+2026-12-01 10:56:45,auth,login_success,zainab,192.168.1.17,Login ok,normal,normal
+2026-12-01 11:05:00,app,access_denied,sara,192.168.1.11,Denied: /finance/report.xlsx,normal,normal_denied
+2026-12-01 11:05:01,app,file_access,fatima,192.168.1.13,Opened shared document,normal,normal
+2026-12-01 11:14:43,app,file_access,usman,192.168.1.14,Opened shared document,normal,normal
+2026-12-01 11:16:36,app,file_access,ahmed,192.168.1.12,Opened shared document,normal,normal
+2026-12-01 11:20:42,app,file_access,bilal,192.168.1.16,Opened shared document,normal,normal
+2026-12-01 11:46:33,app,file_access,ahmed,192.168.1.12,Opened shared document,normal,normal
+2026-12-01 12:09:24,app,file_access,bilal,192.168.1.16,Opened shared document,normal,normal
+2026-12-01 12:10:00,auth,login_failed,zainab,192.168.1.17,Wrong password,normal,B2_below_R2
+2026-12-01 12:10:20,auth,login_failed,zainab,192.168.1.17,Wrong password,normal,B2_below_R2
+2026-12-01 12:10:40,auth,login_success,zainab,192.168.1.17,Login ok,normal,B2_below_R2
+2026-12-01 12:11:09,app,file_access,ali,192.168.1.10,Opened shared document,normal,normal
+2026-12-01 12:14:52,app,file_access,bilal,192.168.1.16,Opened shared document,normal,normal
+2026-12-01 12:18:00,app,file_access,zainab,192.168.1.17,Opened shared document,normal,normal
+2026-12-01 12:20:01,app,file_access,zainab,192.168.1.17,Opened shared document,normal,normal
+2026-12-01 12:37:16,app,file_access,ali,192.168.1.10,Opened shared document,normal,normal
+2026-12-01 12:55:26,app,file_access,zainab,192.168.1.17,Opened shared document,normal,normal
+2026-12-01 12:00:00,auth,login_failed,hina,999.999.1.1,Invalid IP,malformed,M6
+2026-12-01 13:03:58,app,file_access,sara,192.168.1.11,Opened shared document,normal,normal
+2026-12-01 13:06:38,app,file_access,fatima,192.168.1.13,Opened shared document,normal,normal
+2026-12-01 13:07:00,auth,login_failed,sara,192.168.1.11,Wrong password,normal,B3_spread_out
+2026-12-01 13:14:07,app,file_access,fatima,192.168.1.13,Opened shared document,normal,normal
+not-a-time,auth,login_success,sara,192.168.1.11,Bad timestamp,malformed,M2
+2026-12-01 13:25:49,app,file_access,sara,192.168.1.11,Opened shared document,normal,normal
+2026-12-01 13:56:36,app,file_access,fatima,192.168.1.13,Opened shared document,normal,normal
+2026-12-01 13:57:16,app,file_access,sara,192.168.1.11,Opened shared document,normal,normal
+2026-12-01 13:57:28,app,file_access,hina,192.168.1.15,Opened shared document,normal,normal
+2026-12-01 14:07:00,auth,login_failed,sara,192.168.1.11,Wrong password,normal,B3_spread_out
+2026-12-01 11:00:00,auth,,usman,192.168.1.14,Missing event type,malformed,M5
+2026-12-01 14:18:07,app,file_access,usman,192.168.1.14,Opened shared document,normal,normal
+2026-12-01 14:40:00,app,access_denied,usman,192.168.1.14,Denied: /hr/salaries.xlsx,normal,normal_denied
+2026-12-01 14:43:20,app,file_access,fatima,192.168.1.13,Opened shared document,normal,normal
+2026-12-01 14:48:52,app,file_access,hina,192.168.1.15,Opened shared document,normal,normal
+2026-12-01 14:56:06,app,file_access,ali,192.168.1.10,Opened shared document,normal,normal
+2026-12-01 15:07:00,auth,login_failed,sara,192.168.1.11,Wrong password,normal,B3_spread_out
+2026-12-01 15:13:23,app,file_access,hina,192.168.1.15,Opened shared document,normal,normal
+2026-13-45 99:99:99,auth,login_failed,ahmed,10.0.0.1,Impossible date,malformed,M4
+2026-12-01 15:19:28,app,file_access,ali,192.168.1.10,Opened shared document,normal,normal
+2026-12-01 15:20:34,app,file_access,bilal,192.168.1.16,Opened shared document,normal,normal
+2026-12-01 15:22:10,app,file_access,zainab,192.168.1.17,Opened shared document,normal,normal
+2026-12-01 15:22:41,app,file_access,fatima,192.168.1.13,Opened shared document,normal,normal
+2026-12-01 15:23:41,app,file_access,hina,192.168.1.15,Opened shared document,normal,normal
+2026-12-01 16:03:48,app,file_access,ali,192.168.1.10,Opened shared document,normal,normal
+2026-12-01 16:07:00,auth,login_failed,sara,192.168.1.11,Wrong password,normal,B3_spread_out
+2026-12-01 16:14:32,auth,logout,sara,192.168.1.11,Logout,normal,normal
+2026-12-01 16:20:00,auth,login_failed,ali,203.0.113.31,Wrong password,suspicious,B4_exactly_threshold
+2026-12-01 16:20:30,auth,login_failed,ali,203.0.113.31,Wrong password,suspicious,B4_exactly_threshold
+2026-12-01 16:21:00,auth,login_failed,ali,203.0.113.31,Wrong password,suspicious,B4_exactly_threshold
+2026-12-01 16:21:30,auth,login_failed,ali,203.0.113.31,Wrong password,suspicious,B4_exactly_threshold
+2026-12-01 16:22:00,auth,login_failed,ali,203.0.113.31,Wrong password,suspicious,B4_exactly_threshold
+2026-12-01 16:34:07,app,file_access,ali,192.168.1.10,Opened shared document,normal,normal
+2026-12-01 16:36:14,app,file_access,zainab,192.168.1.17,Opened shared document,normal,normal
+2026-12-01 16:53:14,auth,logout,usman,192.168.1.14,Logout,normal,normal
+2026-12-01 17:03:27,auth,logout,ahmed,192.168.1.12,Logout,normal,normal
+2026-12-01 17:07:00,auth,login_failed,sara,192.168.1.11,Wrong password,normal,B3_spread_out
+2026-12-01 17:23:59,auth,logout,bilal,192.168.1.16,Logout,normal,normal
+2026-12-01 17:27:42,auth,logout,hina,192.168.1.15,Logout,normal,normal
+2026-12-01 17:53:02,auth,logout,fatima,192.168.1.13,Logout,normal,normal
+2026-12-01 18:09:01,auth,logout,ali,192.168.1.10,Logout,normal,normal
+2026-12-01 19:13:45,auth,logout,zainab,192.168.1.17,Logout,normal,normal
