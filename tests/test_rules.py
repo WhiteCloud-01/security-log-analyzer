@@ -115,7 +115,7 @@ class IntegrationTests(unittest.TestCase):
         by_rule = {}
         for a in alerts:
             by_rule[a.rule_id] = by_rule.get(a.rule_id, 0) + 1
-        self.assertEqual(by_rule, {"R1": 3, "R2": 2, "R3": 2, "R4": 1, "R5": 1})
+        self.assertEqual(by_rule, {"R1": 4, "R2": 2, "R3": 4, "R4": 1, "R5": 1})
         # no alert may come from a normal or below-threshold scenario
         for a in alerts:
             for s in a.scenarios:

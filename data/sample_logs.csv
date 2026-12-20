@@ -37,9 +37,9 @@ timestamp,source,event_type,username,source_ip,message,label,scenario
 2026-12-01 06:00:32,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
 2026-12-01 06:00:34,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
 2026-12-01 06:00:36,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
-,auth,login_failed,ali,192.168.1.10,Missing timestamp,malformed,M1
 2026-12-01 06:00:38,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
 2026-12-01 06:00:40,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
+2026-12-01 12:00:00,auth,login_failed,hina,999.999.1.1,Invalid IP,malformed,M6
 2026-12-01 06:00:42,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
 2026-12-01 06:00:44,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
 2026-12-01 06:00:46,app,file_access,usman,203.0.113.77,Downloaded file,suspicious,S5_R4_high_volume
@@ -61,6 +61,7 @@ timestamp,source,event_type,username,source_ip,message,label,scenario
 2026-12-01 09:17:59,auth,login_success,bilal,192.168.1.16,Login ok,normal,normal
 2026-12-01 09:33:08,app,file_access,usman,192.168.1.14,Opened shared document,normal,normal
 2026-12-01 09:41:51,app,file_access,ahmed,192.168.1.12,Opened shared document,normal,normal
+2026-12-01 11:00:00,auth,,usman,192.168.1.14,Missing event type,malformed,M5
 2026-12-01 09:43:38,app,file_access,usman,192.168.1.14,Opened shared document,normal,normal
 2026-12-01 09:43:49,app,file_access,ahmed,192.168.1.12,Opened shared document,normal,normal
 2026-12-01 09:44:50,app,file_access,bilal,192.168.1.16,Opened shared document,normal,normal
@@ -72,13 +73,15 @@ timestamp,source,event_type,username,source_ip,message,label,scenario
 2026-12-01 09:51:02,auth,login_success,fatima,192.168.1.13,Login ok,normal,normal
 2026-12-01 09:56:13,app,file_access,bilal,192.168.1.16,Opened shared document,normal,normal
 2026-12-01 10:00:20,app,file_access,hina,192.168.1.15,Opened shared document,normal,normal
+,auth,login_failed,ali,192.168.1.10,Missing timestamp,malformed,M1
 2026-12-01 10:04:01,auth,login_failed,ali,192.168.1.10,Wrong password,normal,normal_typo
 2026-12-01 10:06:17,app,file_access,sara,192.168.1.11,Opened shared document,normal,normal
 2026-12-01 10:07:01,auth,login_success,ali,192.168.1.10,Login ok,normal,normal
 2026-12-01 10:17:00,app,file_access,sara,192.168.1.11,Opened shared document,normal,normal
+2026-12-01 10:30:00,auth,account_created,helpdesk02,192.168.1.5,New account created by admin (approved ticket 1042),normal,H1_authorized_admin_change
+2026-12-01 10:31:00,auth,privilege_change,helpdesk02,192.168.1.5,User added to group Helpdesk-Admins (ticket 1042),normal,H1_authorized_admin_change
 2026-12-01 10:45:15,app,file_access,ahmed,192.168.1.12,Opened shared document,normal,normal
 2026-12-01 10:52:09,app,file_access,usman,192.168.1.14,Opened shared document,normal,normal
-2026-12-01 10:00:00,auth,login_failed
 2026-12-01 10:56:45,auth,login_success,zainab,192.168.1.17,Login ok,normal,normal
 2026-12-01 11:05:00,app,access_denied,sara,192.168.1.11,Denied: /finance/report.xlsx,normal,normal_denied
 2026-12-01 11:05:01,app,file_access,fatima,192.168.1.13,Opened shared document,normal,normal
@@ -95,19 +98,18 @@ timestamp,source,event_type,username,source_ip,message,label,scenario
 2026-12-01 12:18:00,app,file_access,zainab,192.168.1.17,Opened shared document,normal,normal
 2026-12-01 12:20:01,app,file_access,zainab,192.168.1.17,Opened shared document,normal,normal
 2026-12-01 12:37:16,app,file_access,ali,192.168.1.10,Opened shared document,normal,normal
+2026-13-45 99:99:99,auth,login_failed,ahmed,10.0.0.1,Impossible date,malformed,M4
 2026-12-01 12:55:26,app,file_access,zainab,192.168.1.17,Opened shared document,normal,normal
-2026-12-01 12:00:00,auth,login_failed,hina,999.999.1.1,Invalid IP,malformed,M6
 2026-12-01 13:03:58,app,file_access,sara,192.168.1.11,Opened shared document,normal,normal
 2026-12-01 13:06:38,app,file_access,fatima,192.168.1.13,Opened shared document,normal,normal
 2026-12-01 13:07:00,auth,login_failed,sara,192.168.1.11,Wrong password,normal,B3_spread_out
 2026-12-01 13:14:07,app,file_access,fatima,192.168.1.13,Opened shared document,normal,normal
-not-a-time,auth,login_success,sara,192.168.1.11,Bad timestamp,malformed,M2
 2026-12-01 13:25:49,app,file_access,sara,192.168.1.11,Opened shared document,normal,normal
 2026-12-01 13:56:36,app,file_access,fatima,192.168.1.13,Opened shared document,normal,normal
 2026-12-01 13:57:16,app,file_access,sara,192.168.1.11,Opened shared document,normal,normal
 2026-12-01 13:57:28,app,file_access,hina,192.168.1.15,Opened shared document,normal,normal
 2026-12-01 14:07:00,auth,login_failed,sara,192.168.1.11,Wrong password,normal,B3_spread_out
-2026-12-01 11:00:00,auth,,usman,192.168.1.14,Missing event type,malformed,M5
+2026-12-01 10:00:00,auth,login_failed
 2026-12-01 14:18:07,app,file_access,usman,192.168.1.14,Opened shared document,normal,normal
 2026-12-01 14:40:00,app,access_denied,usman,192.168.1.14,Denied: /hr/salaries.xlsx,normal,normal_denied
 2026-12-01 14:43:20,app,file_access,fatima,192.168.1.13,Opened shared document,normal,normal
@@ -115,12 +117,17 @@ not-a-time,auth,login_success,sara,192.168.1.11,Bad timestamp,malformed,M2
 2026-12-01 14:56:06,app,file_access,ali,192.168.1.10,Opened shared document,normal,normal
 2026-12-01 15:07:00,auth,login_failed,sara,192.168.1.11,Wrong password,normal,B3_spread_out
 2026-12-01 15:13:23,app,file_access,hina,192.168.1.15,Opened shared document,normal,normal
-2026-13-45 99:99:99,auth,login_failed,ahmed,10.0.0.1,Impossible date,malformed,M4
+not-a-time,auth,login_success,sara,192.168.1.11,Bad timestamp,malformed,M2
 2026-12-01 15:19:28,app,file_access,ali,192.168.1.10,Opened shared document,normal,normal
 2026-12-01 15:20:34,app,file_access,bilal,192.168.1.16,Opened shared document,normal,normal
 2026-12-01 15:22:10,app,file_access,zainab,192.168.1.17,Opened shared document,normal,normal
 2026-12-01 15:22:41,app,file_access,fatima,192.168.1.13,Opened shared document,normal,normal
 2026-12-01 15:23:41,app,file_access,hina,192.168.1.15,Opened shared document,normal,normal
+2026-12-01 15:30:00,auth,login_failed,hina,192.168.1.15,Wrong password,normal,H3_forgot_password
+2026-12-01 15:30:10,auth,login_failed,hina,192.168.1.15,Wrong password,normal,H3_forgot_password
+2026-12-01 15:30:20,auth,login_failed,hina,192.168.1.15,Wrong password,normal,H3_forgot_password
+2026-12-01 15:30:30,auth,login_failed,hina,192.168.1.15,Wrong password,normal,H3_forgot_password
+2026-12-01 15:30:40,auth,login_failed,hina,192.168.1.15,Wrong password,normal,H3_forgot_password
 2026-12-01 16:03:48,app,file_access,ali,192.168.1.10,Opened shared document,normal,normal
 2026-12-01 16:07:00,auth,login_failed,sara,192.168.1.11,Wrong password,normal,B3_spread_out
 2026-12-01 16:14:32,auth,logout,sara,192.168.1.11,Logout,normal,normal
@@ -137,5 +144,10 @@ not-a-time,auth,login_success,sara,192.168.1.11,Bad timestamp,malformed,M2
 2026-12-01 17:23:59,auth,logout,bilal,192.168.1.16,Logout,normal,normal
 2026-12-01 17:27:42,auth,logout,hina,192.168.1.15,Logout,normal,normal
 2026-12-01 17:53:02,auth,logout,fatima,192.168.1.13,Logout,normal,normal
+2026-12-01 18:00:00,auth,login_failed,usman,203.0.113.88,Wrong password,suspicious,H2_slow_bruteforce
+2026-12-01 18:02:10,auth,login_failed,usman,203.0.113.88,Wrong password,suspicious,H2_slow_bruteforce
+2026-12-01 18:04:20,auth,login_failed,usman,203.0.113.88,Wrong password,suspicious,H2_slow_bruteforce
+2026-12-01 18:06:30,auth,login_failed,usman,203.0.113.88,Wrong password,suspicious,H2_slow_bruteforce
+2026-12-01 18:08:40,auth,login_failed,usman,203.0.113.88,Wrong password,suspicious,H2_slow_bruteforce
 2026-12-01 18:09:01,auth,logout,ali,192.168.1.10,Logout,normal,normal
 2026-12-01 19:13:45,auth,logout,zainab,192.168.1.17,Logout,normal,normal

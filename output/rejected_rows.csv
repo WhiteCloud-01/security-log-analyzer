@@ -1,7 +1,7 @@
 line_no,reason,raw_row
-40,missing timestamp,",auth,login_failed,ali,192.168.1.10,Missing timestamp,malformed,M1"
-81,"too few columns (3 found, 6 needed)","2026-12-01 10:00:00,auth,login_failed"
-99,invalid IP address '999.999.1.1',"2026-12-01 12:00:00,auth,login_failed,hina,999.999.1.1,Invalid IP,malformed,M6"
-104,invalid timestamp 'not-a-time',"not-a-time,auth,login_success,sara,192.168.1.11,Bad timestamp,malformed,M2"
-110,missing event_type,"2026-12-01 11:00:00,auth,,usman,192.168.1.14,Missing event type,malformed,M5"
-118,invalid timestamp '2026-13-45 99:99:99',"2026-13-45 99:99:99,auth,login_failed,ahmed,10.0.0.1,Impossible date,malformed,M4"
+42,invalid IP address '999.999.1.1',"2026-12-01 12:00:00,auth,login_failed,hina,999.999.1.1,Invalid IP,malformed,M6"
+64,missing event_type,"2026-12-01 11:00:00,auth,,usman,192.168.1.14,Missing event type,malformed,M5"
+76,missing timestamp,",auth,login_failed,ali,192.168.1.10,Missing timestamp,malformed,M1"
+101,invalid timestamp '2026-13-45 99:99:99',"2026-13-45 99:99:99,auth,login_failed,ahmed,10.0.0.1,Impossible date,malformed,M4"
+112,"too few columns (3 found, 6 needed)","2026-12-01 10:00:00,auth,login_failed"
+120,invalid timestamp 'not-a-time',"not-a-time,auth,login_success,sara,192.168.1.11,Bad timestamp,malformed,M2"

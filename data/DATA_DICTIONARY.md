@@ -47,7 +47,10 @@ login_success, login_failed, logout, file_access, access_denied, account_created
 | B2_below_R2 | 3 | No alert (2 failures then success, threshold is 3) |
 | B3_spread_out | 5 | No alert (failures too far apart) |
 | B4_exactly_threshold | 5 | R1 (exactly at threshold) |
+| H1_authorized_admin_change | 2 | Benign (approved ticket) but R3 flags it: **false positive** |
+| H2_slow_bruteforce | 5 | Suspicious but 130 s apart, so R1 misses it: **false negative** |
+| H3_forgot_password | 5 | Benign (user forgot password) but R1 flags it: **false positive** |
 | M1 to M6 | 6 | Rejected as malformed |
 
 ## Known limitations
-Small synthetic dataset (140 rows) written by the author. Results show the rules work as designed; they do not prove real-world accuracy.
+Small synthetic dataset (152 rows: 146 events and 6 malformed rows) written by the author. H1 to H3 are deliberate hard cases so that false positives and false negatives can be discussed honestly. Results show the rules work as designed; they do not prove real-world accuracy.

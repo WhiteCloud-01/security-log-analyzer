@@ -1,0 +1,112 @@
+{
+  "metrics": {
+    "unit": "event",
+    "TP": 55,
+    "FP": 7,
+    "TN": 79,
+    "FN": 5,
+    "precision": 0.8870967741935484,
+    "recall": 0.9166666666666666,
+    "f1": 0.9016393442622951,
+    "false_positive_rate": 0.08139534883720931,
+    "per_scenario": {
+      "S1_R1_bruteforce": {
+        "label": "suspicious",
+        "events": 6,
+        "flagged": 6
+      },
+      "S2_R1_R2_bruteforce_success": {
+        "label": "suspicious",
+        "events": 7,
+        "flagged": 7
+      },
+      "S3_R2_only": {
+        "label": "suspicious",
+        "events": 4,
+        "flagged": 4
+      },
+      "S4_R3_priv_change": {
+        "label": "suspicious",
+        "events": 2,
+        "flagged": 2
+      },
+      "S5_R4_high_volume": {
+        "label": "suspicious",
+        "events": 25,
+        "flagged": 25
+      },
+      "S6_R5_access_denied": {
+        "label": "suspicious",
+        "events": 6,
+        "flagged": 6
+      },
+      "normal": {
+        "label": "normal",
+        "events": 60,
+        "flagged": 0
+      },
+      "normal_typo": {
+        "label": "normal",
+        "events": 5,
+        "flagged": 0
+      },
+      "B1_below_threshold": {
+        "label": "normal",
+        "events": 4,
+        "flagged": 0
+      },
+      "H1_authorized_admin_change": {
+        "label": "normal",
+        "events": 2,
+        "flagged": 2
+      },
+      "normal_denied": {
+        "label": "normal",
+        "events": 2,
+        "flagged": 0
+      },
+      "B2_below_R2": {
+        "label": "normal",
+        "events": 3,
+        "flagged": 0
+      },
+      "B3_spread_out": {
+        "label": "normal",
+        "events": 5,
+        "flagged": 0
+      },
+      "H3_forgot_password": {
+        "label": "normal",
+        "events": 5,
+        "flagged": 5
+      },
+      "B4_exactly_threshold": {
+        "label": "suspicious",
+        "events": 5,
+        "flagged": 5
+      },
+      "H2_slow_bruteforce": {
+        "label": "suspicious",
+        "events": 5,
+        "flagged": 0
+      }
+    }
+  },
+  "benchmark": [
+    {
+      "records": 1000,
+      "alerts": 82,
+      "seconds": 0.028
+    },
+    {
+      "records": 10000,
+      "alerts": 814,
+      "seconds": 0.3756
+    },
+    {
+      "records": 50000,
+      "alerts": 4054,
+      "seconds": 5.576
+    }
+  ]
+}

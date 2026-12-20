@@ -155,8 +155,8 @@
       37,
       38,
       39,
+      40,
       41,
-      42,
       43,
       44,
       45,
@@ -182,8 +182,8 @@
       "line 37: 2026-12-01 06:00:32 file_access user=usman ip=203.0.113.77",
       "line 38: 2026-12-01 06:00:34 file_access user=usman ip=203.0.113.77",
       "line 39: 2026-12-01 06:00:36 file_access user=usman ip=203.0.113.77",
-      "line 41: 2026-12-01 06:00:38 file_access user=usman ip=203.0.113.77",
-      "line 42: 2026-12-01 06:00:40 file_access user=usman ip=203.0.113.77",
+      "line 40: 2026-12-01 06:00:38 file_access user=usman ip=203.0.113.77",
+      "line 41: 2026-12-01 06:00:40 file_access user=usman ip=203.0.113.77",
       "line 43: 2026-12-01 06:00:42 file_access user=usman ip=203.0.113.77",
       "line 44: 2026-12-01 06:00:44 file_access user=usman ip=203.0.113.77",
       "line 45: 2026-12-01 06:00:46 file_access user=usman ip=203.0.113.77",
@@ -217,6 +217,59 @@
   },
   {
     "alert_id": "A-0009",
+    "timestamp": "2026-12-01 10:30:00",
+    "rule_id": "R3",
+    "rule_name": "Privileged account change",
+    "severity": "High",
+    "entity": "helpdesk02",
+    "reason": "Event 'account_created' observed for 'helpdesk02'. Verify it was authorized.",
+    "evidence_lines": [
+      81
+    ],
+    "evidence": [
+      "line 81: 2026-12-01 10:30:00 account_created user=helpdesk02 ip=192.168.1.5"
+    ]
+  },
+  {
+    "alert_id": "A-0010",
+    "timestamp": "2026-12-01 10:31:00",
+    "rule_id": "R3",
+    "rule_name": "Privileged account change",
+    "severity": "High",
+    "entity": "helpdesk02",
+    "reason": "Event 'privilege_change' observed for 'helpdesk02'. Verify it was authorized.",
+    "evidence_lines": [
+      82
+    ],
+    "evidence": [
+      "line 82: 2026-12-01 10:31:00 privilege_change user=helpdesk02 ip=192.168.1.5"
+    ]
+  },
+  {
+    "alert_id": "A-0011",
+    "timestamp": "2026-12-01 15:30:40",
+    "rule_id": "R1",
+    "rule_name": "Repeated failed logins",
+    "severity": "Medium",
+    "entity": "hina",
+    "reason": "5 failed logins for 'hina' within 300 seconds (threshold 5).",
+    "evidence_lines": [
+      126,
+      127,
+      128,
+      129,
+      130
+    ],
+    "evidence": [
+      "line 126: 2026-12-01 15:30:00 login_failed user=hina ip=192.168.1.15",
+      "line 127: 2026-12-01 15:30:10 login_failed user=hina ip=192.168.1.15",
+      "line 128: 2026-12-01 15:30:20 login_failed user=hina ip=192.168.1.15",
+      "line 129: 2026-12-01 15:30:30 login_failed user=hina ip=192.168.1.15",
+      "line 130: 2026-12-01 15:30:40 login_failed user=hina ip=192.168.1.15"
+    ]
+  },
+  {
+    "alert_id": "A-0012",
     "timestamp": "2026-12-01 16:22:00",
     "rule_id": "R1",
     "rule_name": "Repeated failed logins",
@@ -224,18 +277,18 @@
     "entity": "ali",
     "reason": "5 failed logins for 'ali' within 300 seconds (threshold 5).",
     "evidence_lines": [
-      127,
-      128,
-      129,
-      130,
-      131
+      134,
+      135,
+      136,
+      137,
+      138
     ],
     "evidence": [
-      "line 127: 2026-12-01 16:20:00 login_failed user=ali ip=203.0.113.31",
-      "line 128: 2026-12-01 16:20:30 login_failed user=ali ip=203.0.113.31",
-      "line 129: 2026-12-01 16:21:00 login_failed user=ali ip=203.0.113.31",
-      "line 130: 2026-12-01 16:21:30 login_failed user=ali ip=203.0.113.31",
-      "line 131: 2026-12-01 16:22:00 login_failed user=ali ip=203.0.113.31"
+      "line 134: 2026-12-01 16:20:00 login_failed user=ali ip=203.0.113.31",
+      "line 135: 2026-12-01 16:20:30 login_failed user=ali ip=203.0.113.31",
+      "line 136: 2026-12-01 16:21:00 login_failed user=ali ip=203.0.113.31",
+      "line 137: 2026-12-01 16:21:30 login_failed user=ali ip=203.0.113.31",
+      "line 138: 2026-12-01 16:22:00 login_failed user=ali ip=203.0.113.31"
     ]
   }
 ]

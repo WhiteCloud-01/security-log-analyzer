@@ -104,6 +104,23 @@ for i in range(5):
 burst(DAY + timedelta(hours=16, minutes=20), 5, 30, "login_failed", "ali",
       "203.0.113.31", "Wrong password", "suspicious", "B4_exactly_threshold")
 
+# ---------- 3b. HARD cases (the rules get these WRONG on purpose) ----------
+# H1  Authorized admin creates a helpdesk account (benign, but R3 will flag it -> false positive)
+add(DAY + timedelta(hours=10, minutes=30), "account_created", "helpdesk02", "192.168.1.5",
+    "New account created by admin (approved ticket 1042)", "normal", "H1_authorized_admin_change")
+add(DAY + timedelta(hours=10, minutes=31), "privilege_change", "helpdesk02", "192.168.1.5",
+    "User added to group Helpdesk-Admins (ticket 1042)", "normal", "H1_authorized_admin_change")
+
+# H2  Slow "low and slow" guessing: 5 failures, 130 s apart (suspicious, but never 5 inside
+#     300 s, so R1 misses it -> false negative)
+burst(DAY + timedelta(hours=18, minutes=0), 5, 130, "login_failed", "usman",
+      "203.0.113.88", "Wrong password", "suspicious", "H2_slow_bruteforce")
+
+# H3  Legitimate user forgot a password: 5 quick failures, then gives up (benign, but R1
+#     will flag it -> false positive)
+burst(DAY + timedelta(hours=15, minutes=30), 5, 10, "login_failed", "hina",
+      "192.168.1.15", "Wrong password", "normal", "H3_forgot_password")
+
 # ---------- 4. sort by time, then insert MALFORMED rows ----------
 rows.sort(key=lambda r: r[0])
 

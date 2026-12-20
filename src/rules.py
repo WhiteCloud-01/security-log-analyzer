@@ -27,7 +27,10 @@ def _find_bursts(events, count, window_seconds):
     bursts, i = [], 0
     while i < len(events):
         start = events[i].timestamp
-        in_window = [e for e in events[i:] if e.timestamp - start <= window]
+        j = i
+        while j < len(events) and events[j].timestamp - start <= window:
+            j += 1
+        in_window = events[i:j]
         if len(in_window) >= count:
             bursts.append(in_window)
             i += len(in_window)

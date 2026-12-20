@@ -64,9 +64,9 @@ class ParserTests(unittest.TestCase):
             parse_log_file(name)
 
     def test_sample_dataset_counts(self):
-        """Integration test: the real dataset has 134 good rows and 6 bad rows."""
+        """Integration test: the real dataset has 146 good rows and 6 bad rows."""
         result = parse_log_file(ROOT / "data" / "sample_logs.csv")
-        self.assertEqual(len(result.events), 134)
+        self.assertEqual(len(result.events), 146)
         self.assertEqual(len(result.rejected), 6)
 
 
