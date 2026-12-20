@@ -96,17 +96,17 @@
     {
       "records": 1000,
       "alerts": 82,
-      "seconds": 0.028
+      "seconds": 0.0294
     },
     {
       "records": 10000,
       "alerts": 814,
-      "seconds": 0.3756
+      "seconds": 0.3559
     },
     {
       "records": 50000,
       "alerts": 4054,
-      "seconds": 5.576
+      "seconds": 5.1101
     }
   ]
 }
